@@ -22,7 +22,7 @@ See `infra/config/bootstrap.json`.
 
 ```json
 {
-  "repository": "gardusi-gustavo/game-logic-grid",
+  "repository": "organization-oss/game-logic-grid",
   "default_branch": "main",
   "required_approvals": 1,
   "squash_merge": true,
